@@ -1,6 +1,6 @@
 # The PetHouse Mobile
 
-**Student:** Maylis (add your full name)
+**Student:** ZERGUINI Maylis
 **Module:** WAMD, TD-TP 5, ENSTA Algiers
 
 ## Description
