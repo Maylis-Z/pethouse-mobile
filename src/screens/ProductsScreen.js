@@ -137,7 +137,7 @@ export default function ProductsScreen({ navigation }) {
           <ProductCard
             product={item}
             width={cardWidth}
-            onPress={() => navigation.navigate('ProductDetails', { productId: item.id ?? item._id })}
+            onPress={() => navigation.navigate('ProductDetails', { productId: item._id ?? item.id })}
           />
         )}
         ListEmptyComponent={

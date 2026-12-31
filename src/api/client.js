@@ -2,7 +2,7 @@ import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Change only this line when you switch Wi-Fi networks
-const PC_IP = '10.252.163.1';
+const PC_IP = '10.16.199.1';;
 
 export const API_URL = `http://${PC_IP}:5000`;
 
